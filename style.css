@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
+input[type="text"] {
+    width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #999;
+}
+
+button {
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #999;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
+
+input[type="text"] {
+    width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #999;
+}
+
+button {
+    padding: 8px 15px;
+    margin-right: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #999;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ddd;
+}
